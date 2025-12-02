@@ -1,0 +1,54 @@
+# Unity
+.DS_Store
+.vscode/
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Unity Generated
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+Packages/
+UserSettings/
+
+# Visual Studio / Rider
+.vs/
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.sln
+*.csproj
+*.unityproj
+*.booproj
+*.sln.DotSettings.user
+
+# Mac
+.DS_Store
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Meta files
+*.meta
